@@ -1,0 +1,41 @@
+C:\Users\USER\Documents\Visual Studio 2015\Projects\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+C:\Users\USER\Documents\Visual Studio 2015\Projects\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe
+C:\Users\USER\Documents\Visual Studio 2015\Projects\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.pdb
+C:\Users\USER\Documents\Visual Studio 2015\Projects\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+C:\Users\USER\Documents\Visual Studio 2015\Projects\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.pdb
+D:\Bluetooth\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csprojResolveAssemblyReference.cache
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.pdb
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csproj.AssemblyReference.cache
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe.config
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csproj.CoreCompileInputs.cache
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\محمد عبده + محمد نشوان W3\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csproj.AssemblyReference.cache
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe.config
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csproj.CoreCompileInputs.cache
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.pdb
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\Antlr4.Runtime.Standard.dll
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\Antlr4.Runtime.Standard.xml
+D:\IBBUNEVER\Level 4_Amro Al-Raawi\First Term\Compilers Theory\Project\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCo.FBD8EAB9.Up2Date
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.pdb
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\Antlr4.Runtime.Standard.dll
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\Antlr4.Runtime.Standard.xml
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
+C:\Users\pc\Desktop\مشروع المترجمات\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.csprojResolveAssemblyReference.cache
+D:\University\level4\first_semester\مترجمات\المشروع النهائي\ArabicCodeEditor\ArabicCodeEditor\bin\Debug\ArabicCodeEditor.exe.config
+D:\University\level4\first_semester\مترجمات\المشروع النهائي\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.exe
+D:\University\level4\first_semester\مترجمات\المشروع النهائي\ArabicCodeEditor\ArabicCodeEditor\obj\Debug\ArabicCodeEditor.pdb
